@@ -3,4 +3,4 @@ In order to build tile viewer, you will need the following libraries:
 * glew
 * glut
 * libcurl (https://curl.haxx.se/download.html)
-* OpenSSL
+* OpenSSL (http://wiki.overbyte.eu/wiki/index.php/ICS_Download)

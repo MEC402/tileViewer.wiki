@@ -11,3 +11,4 @@ Repository configuration
 
 Comments and discussions in here.
 
+DevNotes Is the place for development notes.

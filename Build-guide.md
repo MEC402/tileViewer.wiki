@@ -5,6 +5,7 @@ In order to build tile viewer, you will need the following libraries:
 * glm (this is currently configured to be installed via NuGet when you build the project)
 * libcurl (https://curl.haxx.se/download.html)
 * OpenSSL (http://wiki.overbyte.eu/wiki/index.php/ICS_Download)
+* RapidJSON (https://github.com/Tencent/rapidjson)
 
 You will need to link with these libs:
 * opengl32.lib

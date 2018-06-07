@@ -1,5 +1,8 @@
-## Viewer.cpp
-Main entry point for the program, contains main draw call functions
+## TileViewer.cpp
+Main entry point for the program, initializes panorama list, parses flags, etc.
+
+## STViewer.cpp
+ST scaling version of the program.  Called on by TileViewer.cpp, and performs all the OpenGL draw calls and etc.
 
 ## CubePoints.cpp
 Class used to generate a field of vertex points for the Geometry shader to draw quads from

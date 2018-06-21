@@ -1,3 +1,7 @@
+# Mouse Controls
+Right click will open a dialog menu.  Does not seem to work in fullscreen mode across the 5-Panel display for some odd reason.
+
+
 # Keyboard Controls
 | Key | Action |
 | --- | --- |

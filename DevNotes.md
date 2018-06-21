@@ -1,11 +1,14 @@
-Steve Cutchin
+### Steve Cutchin
 
 curl is a file downloader.
 need a JSON parser to simply reading parsing the structure of the JSON file.
 experimenting with jsonlib
 
 
-Michael Burke
+***
+
+
+### Michael Burke
 
 Explanation on CubePoints calculations:
 * In the constructor, the parameter `maxResDepth` is the power of 2 for how many tiles in a single face, across a single axis to generate.  EX: `maxResDepth = 3` means 2^3 = 8 tiles for any given face on a single axis.

@@ -20,3 +20,10 @@ And you will need these dlls:
 * libcurl.dll
 * libssl-1_1.dll (required for libcurl)
 * libcrypto-1_1.dll (required for libcurl)
+
+To build with Kinect motion control support, you will need:
+* Kinect V2 (Not tested with V1)
+* Kinect V2.0 SDK
+
+To build without Kinect motion control support or Oculus VR Headset support:
+* Open Share.h, comment out `#define OCULUS` and `#define KINECT`

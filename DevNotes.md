@@ -33,6 +33,7 @@ In CubePoints::QuadSetDepth :
 
 
 _TODO:_ Actually detail why these bitwise operations op the wise bits they do
+
 Geometry Shader:
 * `int wl = (0x01 << (3 - vin[0].vDepth))` calculates the denominator for our ST scaling ratio (1,2,4, or 8)
 * `float segl = 1.0 / (wl * 1.0)` gives us our ST scaling ratio
